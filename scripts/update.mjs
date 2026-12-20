@@ -15,7 +15,7 @@ const TIER_NAMES = ['Default', 'Bronze', 'Silver', 'Gold'];
 
 // Every achievement that can still be earned, with what GitHub asks for each tier.
 const ACHIEVEMENTS = [
-  { slug: 'pull-shark', name: 'Pull Shark', emoji: '🦈', how: 'Pull requests you opened that got merged', tiers: [2, 16, 128, 1024], unit: 'merged pull requests', metric: 'merged' },
+  { slug: 'pull-shark', name: 'Pull Shark', emoji: '🦈', how: 'Public pull requests you opened that got merged', tiers: [2, 16, 128, 1024], unit: 'merged pull requests', metric: 'merged' },
   { slug: 'galaxy-brain', name: 'Galaxy Brain', emoji: '🧠', how: 'Answers in Discussions that were marked as the answer', tiers: [2, 8, 16, 32], unit: 'accepted answers', metric: 'answers' },
   { slug: 'starstruck', name: 'Starstruck', emoji: '⭐', how: 'Stars on one of your own repositories', tiers: [16, 128, 512, 4096], unit: 'stars on the best repo', metric: 'stars' },
   { slug: 'pair-extraordinaire', name: 'Pair Extraordinaire', emoji: '👯', how: 'Merged pull requests with commits you wrote together with someone else', tiers: [1, 10, 24, 48], unit: 'co-authored commits', one: 'co-authored commit', metric: 'pairs' },
@@ -60,7 +60,8 @@ async function earnedFromProfile() {
 }
 
 async function mergedPullRequests() {
-  return (await api(`/search/issues?q=${encodeURIComponent(`author:${USER} type:pr is:merged`)}&per_page=1`)).total_count;
+  // Public ones only, so every run counts the same thing whoever's token it uses.
+  return (await api(`/search/issues?q=${encodeURIComponent(`author:${USER} type:pr is:merged is:public`)}&per_page=1`)).total_count;
 }
 
 async function acceptedAnswers() {
