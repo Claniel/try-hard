@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="586" viewBox="0 0 840 586" role="img" aria-label="Try Hard: 5 of 19 achievement tiers">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/></linearGradient>
+  <linearGradient id="fire" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff7a18"/><stop offset="0.55" stop-color="#ff3d6e"/><stop offset="1" stop-color="#b14dff"/></linearGradient>
+  <linearGradient id="done" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3dffa2"/><stop offset="1" stop-color="#3dd6ff"/></linearGradient>
+</defs>
+<rect width="840" height="586" rx="18" fill="url(#bg)" stroke="#30363d"/>
+<text x="32" y="62" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="url(#fire)" letter-spacing="3">TRY HARD</text>
+<text x="34" y="90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#8b949e">Every GitHub achievement, every tier. Earned for real.</text>
+<text x="808" y="62" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#e6edf3">5<tspan font-size="20" fill="#8b949e"> / 19 tiers</tspan></text>
+<rect x="32" y="108" width="776" height="12" rx="6" fill="#21262d"/>
+<rect x="32" y="108" width="204.21052631578945" height="12" rx="6" fill="url(#fire)"/>
+<text x="32" y="172" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#e6edf3">Pull Shark</text>
+<circle cx="250" cy="166" r="7" fill="#3dffa2" stroke="none"/>
+<circle cx="272" cy="166" r="7" fill="#cd7f32" stroke="none"/>
+<circle cx="294" cy="166" r="7" fill="#21262d" stroke="#30363d"/>
+<circle cx="316" cy="166" r="7" fill="#21262d" stroke="#30363d"/>
+<rect x="350" y="160" width="300" height="12" rx="6" fill="#21262d"/>
+<rect x="350" y="160" width="18.75" height="12" rx="6" fill="url(#fire)"/>
+<text x="808" y="172" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">23 / 128</text>
+<text x="32" y="192" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e">Pull requests you opened that got merged</text>
+<text x="32" y="230" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#e6edf3">Galaxy Brain</text>
+<circle cx="250" cy="224" r="7" fill="#21262d" stroke="#30363d"/>
+<circle cx="272" cy="224" r="7" fill="#21262d" stroke="#30363d"/>
+<circle cx="294" cy="224" r="7" fill="#21262d" stroke="#30363d"/>
+<circle cx="316" cy="224" r="7" fill="#21262d" stroke="#30363d"/>
+<rect x="350" y="218" width="300" height="12" rx="6" fill="#21262d"/>
+<rect x="350" y="218" width="150" height="12" rx="6" fill="url(#fire)"/>
+<text x="808" y="230" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">1 / 2</text>
+<text x="32" y="250" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e">Answers in Discussions that were marked as the answer</text>
+<text x="32" y="288" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#e6edf3">Starstruck</text>
+<circle cx="250" cy="282" r="7" fill="#21262d" stroke="#30363d"/>
+<circle cx="272" cy="282" r="7" fill="#21262d" stroke="#30363d"/>
+<circle cx="294" cy="282" r="7" fill="#21262d" stroke="#30363d"/>
+<circle cx="316" cy="282" r="7" fill="#21262d" stroke="#30363d"/>
+<rect x="350" y="276" width="300" height="12" rx="6" fill="#21262d"/>
+<rect x="350" y="276" width="37.5" height="12" rx="6" fill="url(#fire)"/>
+<text x="808" y="288" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">2 / 16</text>
+<text x="32" y="308" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e">Stars on one of your own repositories</text>
+<text x="32" y="346" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#e6edf3">Pair Extraordinaire</text>
+<circle cx="250" cy="340" r="7" fill="#21262d" stroke="#30363d"/>
+<circle cx="272" cy="340" r="7" fill="#21262d" stroke="#30363d"/>
+<circle cx="294" cy="340" r="7" fill="#21262d" stroke="#30363d"/>
+<circle cx="316" cy="340" r="7" fill="#21262d" stroke="#30363d"/>
+<rect x="350" y="334" width="300" height="12" rx="6" fill="#21262d"/>
+<text x="808" y="346" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">0 / 1</text>
+<text x="32" y="366" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e">Merged pull requests with commits you wrote together with someone else</text>
+<text x="32" y="404" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#e6edf3">Quickdraw</text>
+<circle cx="250" cy="398" r="7" fill="#3dffa2" stroke="none"/>
+<rect x="350" y="392" width="300" height="12" rx="6" fill="#21262d"/>
+<rect x="350" y="392" width="300" height="12" rx="6" fill="url(#done)"/>
+<text x="808" y="404" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#3dffa2">Earned</text>
+<text x="32" y="424" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e">Close an issue or pull request within 5 minutes of opening it</text>
+<text x="32" y="462" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#e6edf3">YOLO</text>
+<circle cx="250" cy="456" r="7" fill="#3dffa2" stroke="none"/>
+<rect x="350" y="450" width="300" height="12" rx="6" fill="#21262d"/>
+<rect x="350" y="450" width="300" height="12" rx="6" fill="url(#done)"/>
+<text x="808" y="462" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#3dffa2">Earned</text>
+<text x="32" y="482" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e">Merge a pull request without a review</text>
+<text x="32" y="520" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#e6edf3">Public Sponsor</text>
+<circle cx="250" cy="514" r="7" fill="#3dffa2" stroke="none"/>
+<rect x="350" y="508" width="300" height="12" rx="6" fill="#21262d"/>
+<rect x="350" y="508" width="300" height="12" rx="6" fill="url(#done)"/>
+<text x="808" y="520" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#3dffa2">Earned</text>
+<text x="32" y="540" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e">Sponsor someone in public through GitHub Sponsors</text>
+</svg>
