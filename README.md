@@ -14,7 +14,7 @@
 
 | Badge | What it takes | Tier now | Progress | Next goal |
 |---|---|---|---|---|
-| 🦈 **Pull Shark** | Public pull requests you opened that got merged | x2 Bronze | `███░░░░░░░░░░░░░░░░░` 30 / 128 | x3 at 128 merged pull requests |
+| 🦈 **Pull Shark** | Public pull requests you opened that got merged | x2 Bronze | `███░░░░░░░░░░░░░░░░░` 31 / 128 | x3 at 128 merged pull requests |
 | 🧠 **Galaxy Brain** | Answers in Discussions that were marked as the answer | Not yet | `░░░░░░░░░░░░░░░░░░░░` 0 / 2 | Unlock at 2 accepted answers |
 | ⭐ **Starstruck** | Stars on one of your own repositories | Not yet | `███░░░░░░░░░░░░░░░░░` 2 / 16 | Unlock at 16 stars on the best repo |
 | 👯 **Pair Extraordinaire** | Merged pull requests with commits you wrote together with someone else | Not yet | `░░░░░░░░░░░░░░░░░░░░` 0 / 1 | Unlock at 1 co-authored commit |
@@ -39,6 +39,6 @@ Everything on this board is earned for real. No fake pull requests, no bought or
 
 ## ⚙️ How it updates
 
-Once a day a small script ([scripts/update.mjs](scripts/update.mjs)) reads my public achievements page and the public GitHub API, then redraws this page and the card above. It only commits when a number really moved, and the last move was on 2026-12-20.
+Once a day a small script ([scripts/update.mjs](scripts/update.mjs)) reads my public achievements page and the public GitHub API, then redraws this page and the card above. It only commits when a number really moved, and the last move was on 2026-12-21.
 
 Want your own? Fork it, set `TRY_HARD_USER` in [the workflow](.github/workflows/update.yml) to your username, and run it once.
