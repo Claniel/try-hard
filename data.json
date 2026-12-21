@@ -5,13 +5,13 @@
     "quickdraw": 1,
     "yolo": 1
   },
-  "merged": 45,
+  "merged": 46,
   "answers": 1,
   "best": {
     "name": "chibi-desktop-assistant",
     "stars": 2
   },
-  "pairs": 1,
+  "pairs": 0,
   "stars": 2,
   "since": "2026-12-21"
 }
