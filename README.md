@@ -14,7 +14,7 @@
 
 | Badge | What it takes | Tier now | Progress | Next goal |
 |---|---|---|---|---|
-| 🦈 **Pull Shark** | Public pull requests you opened that got merged | x2 Bronze | `████░░░░░░░░░░░░░░░░` 38 / 128 | x3 at 128 merged pull requests |
+| 🦈 **Pull Shark** | Public pull requests you opened that got merged | x2 Bronze | `████░░░░░░░░░░░░░░░░` 39 / 128 | x3 at 128 merged pull requests |
 | 🧠 **Galaxy Brain** | Answers in Discussions that were marked as the answer | Not yet | `░░░░░░░░░░░░░░░░░░░░` 0 / 2 | Unlock at 2 accepted answers |
 | ⭐ **Starstruck** | Stars on one of your own repositories | Not yet | `███░░░░░░░░░░░░░░░░░` 2 / 16 | Unlock at 16 stars on the best repo |
 | 👯 **Pair Extraordinaire** | Merged pull requests with commits you wrote together with someone else | Not yet | `░░░░░░░░░░░░░░░░░░░░` 0 / 1 | Unlock at 1 co-authored commit |
