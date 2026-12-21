@@ -25,7 +25,8 @@
 <circle cx="294" cy="224" r="7" fill="#21262d" stroke="#30363d"/>
 <circle cx="316" cy="224" r="7" fill="#21262d" stroke="#30363d"/>
 <rect x="350" y="218" width="300" height="12" rx="6" fill="#21262d"/>
-<text x="808" y="230" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">0 / 2</text>
+<rect x="350" y="218" width="150" height="12" rx="6" fill="url(#fire)"/>
+<text x="808" y="230" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">1 / 2</text>
 <text x="32" y="250" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e">Answers in Discussions that were marked as the answer</text>
 <text x="32" y="288" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#e6edf3">Starstruck</text>
 <circle cx="250" cy="282" r="7" fill="#21262d" stroke="#30363d"/>
