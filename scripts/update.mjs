@@ -1,7 +1,7 @@
 // Reads the public achievements page and the public GitHub API, then redraws README.md and assets/try-hard.svg.
 // Run it with a token in GITHUB_TOKEN (the one GitHub Actions gives every workflow is enough).
 // If a source cannot be read, the last known value from data.json is kept, so a bad day never wipes progress.
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -130,9 +130,15 @@ const rows = ACHIEVEMENTS.map((a) => {
 const totalTiers = ACHIEVEMENTS.reduce((n, a) => n + a.tiers.length, 0);
 const doneTiers = rows.reduce((n, r) => n + r.tier, 0);
 
-const bar = (share, width = 20) => {
-  const full = Math.round(share * width);
-  return `${'█'.repeat(full)}${'░'.repeat(width - full)}`;
+// A small picture per row keeps the table narrow and looks the same on every font and phone.
+const BAR_W = 96;
+const BAR_H = 8;
+const barSvg = (share, maxed) => {
+  const fill = share > 0 ? `<rect width="${Math.max(BAR_H, Math.round(BAR_W * share))}" height="${BAR_H}" rx="${BAR_H / 2}" fill="url(#g)"/>` : '';
+  const stops = maxed
+    ? '<stop offset="0" stop-color="#3dffa2"/><stop offset="1" stop-color="#3dd6ff"/>'
+    : '<stop offset="0" stop-color="#ff7a18"/><stop offset="0.55" stop-color="#ff3d6e"/><stop offset="1" stop-color="#b14dff"/>';
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${BAR_W}" height="${BAR_H}" viewBox="0 0 ${BAR_W} ${BAR_H}"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0">${stops}</linearGradient></defs><rect width="${BAR_W}" height="${BAR_H}" rx="${BAR_H / 2}" fill="#8b949e" fill-opacity="0.25"/>${fill}</svg>\n`;
 };
 const tierLabel = (r) => {
   if (!r.tier) return 'Not yet';
@@ -142,12 +148,16 @@ const tierLabel = (r) => {
 const nextGoal = (r) => {
   if (r.next === null) return r.tiers.length === 1 ? 'Done' : 'Maxed out 👑';
   if (r.have === null) return 'Do it once';
+  if (r.have >= r.next) return 'Reached, waiting for GitHub to show it';
   const unit = r.next === 1 && r.one ? r.one : r.unit;
   return r.tier === 0 ? `Unlock at ${r.next} ${unit}` : `x${r.tier + 1} at ${r.next} ${unit}`;
 };
 const progress = (r) => {
-  if (r.have === null) return r.tier ? '`████████████████████` done' : '`░░░░░░░░░░░░░░░░░░░░` not yet';
-  return `\`${bar(r.share)}\` ${r.have}${r.next !== null ? ` / ${r.next}` : ''}`;
+  const maxed = r.next === null;
+  const pct = Math.round(r.share * 100);
+  const img = `<img src="assets/bars/${r.slug}.svg" width="${BAR_W}" height="${BAR_H}" alt="${pct}%">`;
+  if (r.have === null) return `${r.tier ? 'done' : 'not yet'}<br>${img}`;
+  return `${r.have}${r.next !== null ? `&nbsp;/&nbsp;${r.next}` : ''}<br>${img}`;
 };
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -237,6 +247,8 @@ Want your own? Fork it, set \`TRY_HARD_USER\` in [the workflow](.github/workflow
 }
 
 writeFileSync(join(root, 'assets', 'try-hard.svg'), svg());
+mkdirSync(join(root, 'assets', 'bars'), { recursive: true });
+for (const r of rows) writeFileSync(join(root, 'assets', 'bars', `${r.slug}.svg`), barSvg(r.share, r.next === null));
 writeFileSync(join(root, 'README.md'), readme());
 writeFileSync(dataFile, `${JSON.stringify({ ...now, since }, null, 2)}\n`);
 console.log(`${doneTiers}/${totalTiers} tiers · merged ${now.merged} · answers ${now.answers} · stars ${now.stars} · pairs ${now.pairs} · earned ${JSON.stringify(now.earned)}${changed ? ' · changed' : ''}`);
