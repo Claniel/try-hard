@@ -4,9 +4,9 @@
 
 **Every GitHub achievement. Every tier. No shortcuts.**
 
-<img src="assets/try-hard.svg" alt="Try Hard progress: 5 of 19 achievement tiers" width="100%">
+<img src="assets/try-hard.svg" alt="Try Hard progress: 6 of 19 achievement tiers" width="100%">
 
-**5 of 19 tiers unlocked** · see them live on [my profile](https://github.com/Claniel?tab=achievements)
+**6 of 19 tiers unlocked** · see them live on [my profile](https://github.com/Claniel?tab=achievements)
 
 </div>
 
@@ -15,7 +15,7 @@
 | Badge | What it takes | Tier now | Progress | Next goal |
 |---|---|---|---|---|
 | 🦈 **Pull Shark** | Public pull requests you opened that got merged | x2 Bronze | 84&nbsp;/&nbsp;128<br><img src="assets/bars/pull-shark.svg" width="96" height="8" alt="61%"> | x3 at 128 merged pull requests |
-| 🧠 **Galaxy Brain** | Answers in Discussions that were marked as the answer | Not yet | 1&nbsp;/&nbsp;2<br><img src="assets/bars/galaxy-brain.svg" width="96" height="8" alt="50%"> | Unlock at 2 accepted answers |
+| 🧠 **Galaxy Brain** | Answers in Discussions that were marked as the answer | Default | 1&nbsp;/&nbsp;8<br><img src="assets/bars/galaxy-brain.svg" width="96" height="8" alt="0%"> | x2 at 8 accepted answers |
 | ⭐ **Starstruck** | Stars on one of your own repositories | Not yet | 2&nbsp;/&nbsp;16<br><img src="assets/bars/starstruck.svg" width="96" height="8" alt="13%"> | Unlock at 16 stars on the best repo |
 | 👯 **Pair Extraordinaire** | Merged pull requests with commits you wrote together with someone else | Not yet | 0&nbsp;/&nbsp;1<br><img src="assets/bars/pair-extraordinaire.svg" width="96" height="8" alt="0%"> | Unlock at 1 co-authored commit |
 | 🤠 **Quickdraw** | Close an issue or pull request within 5 minutes of opening it | Earned ✅ | done<br><img src="assets/bars/quickdraw.svg" width="96" height="8" alt="100%"> | Done |
