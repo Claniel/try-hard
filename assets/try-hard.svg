@@ -16,8 +16,8 @@
 <circle cx="294" cy="166" r="7" fill="#21262d" stroke="#30363d"/>
 <circle cx="316" cy="166" r="7" fill="#21262d" stroke="#30363d"/>
 <rect x="350" y="160" width="300" height="12" rx="6" fill="#21262d"/>
-<rect x="350" y="160" width="200.89285714285714" height="12" rx="6" fill="url(#fire)"/>
-<text x="808" y="172" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">91 / 128</text>
+<rect x="350" y="160" width="203.57142857142858" height="12" rx="6" fill="url(#fire)"/>
+<text x="808" y="172" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">92 / 128</text>
 <text x="32" y="192" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e">Public pull requests you opened that got merged</text>
 <text x="32" y="230" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#e6edf3">Galaxy Brain</text>
 <circle cx="250" cy="224" r="7" fill="#3dffa2" stroke="none"/>
