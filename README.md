@@ -14,8 +14,8 @@
 
 | Badge | What it takes | Tier now | Progress | Next goal |
 |---|---|---|---|---|
-| 🦈 **Pull Shark** | Public pull requests you opened that got merged | x2 Bronze | 90&nbsp;/&nbsp;128<br><img src="assets/bars/pull-shark.svg" width="96" height="8" alt="66%"> | x3 at 128 merged pull requests |
-| 🧠 **Galaxy Brain** | Answers in Discussions that were marked as the answer | Default | 1&nbsp;/&nbsp;8<br><img src="assets/bars/galaxy-brain.svg" width="96" height="8" alt="0%"> | x2 at 8 accepted answers |
+| 🦈 **Pull Shark** | Public pull requests you opened that got merged | x2 Bronze | 91&nbsp;/&nbsp;128<br><img src="assets/bars/pull-shark.svg" width="96" height="8" alt="67%"> | x3 at 128 merged pull requests |
+| 🧠 **Galaxy Brain** | Answers in Discussions that were marked as the answer | Default | 2&nbsp;/&nbsp;8<br><img src="assets/bars/galaxy-brain.svg" width="96" height="8" alt="0%"> | x2 at 8 accepted answers |
 | ⭐ **Starstruck** | Stars on one of your own repositories | Not yet | 2&nbsp;/&nbsp;16<br><img src="assets/bars/starstruck.svg" width="96" height="8" alt="13%"> | Unlock at 16 stars on the best repo |
 | 👯 **Pair Extraordinaire** | Merged pull requests with commits you wrote together with someone else | Not yet | 0&nbsp;/&nbsp;1<br><img src="assets/bars/pair-extraordinaire.svg" width="96" height="8" alt="0%"> | Unlock at 1 co-authored commit |
 | 🤠 **Quickdraw** | Close an issue or pull request within 5 minutes of opening it | Earned ✅ | done<br><img src="assets/bars/quickdraw.svg" width="96" height="8" alt="100%"> | Done |
