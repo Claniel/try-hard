@@ -1,12 +1,12 @@
 {
   "earned": {
+    "pull-shark": 3,
     "galaxy-brain": 1,
-    "pull-shark": 2,
     "public-sponsor": 1,
     "quickdraw": 1,
     "yolo": 1
   },
-  "merged": 124,
+  "merged": 125,
   "answers": 5,
   "best": {
     "name": "chibi-desktop-assistant",
