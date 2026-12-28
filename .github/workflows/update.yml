@@ -2,7 +2,7 @@ name: Refresh progress
 
 on:
   schedule:
-    - cron: '23 5 * * *'
+    - cron: '23 5 * * 1'
   workflow_dispatch:
   push:
     branches: [main]
