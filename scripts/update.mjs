@@ -240,7 +240,7 @@ Everything on this board is earned for real. No fake pull requests, no bought or
 
 ## ⚙️ How it updates
 
-Once a day a small script ([scripts/update.mjs](scripts/update.mjs)) reads my public achievements page and the public GitHub API, then redraws this page and the card above. It only commits when a number really moved${since ? `, and the last move was on ${since}` : ''}.
+Once a week a small script ([scripts/update.mjs](scripts/update.mjs)) reads my public achievements page and the public GitHub API, then redraws this page and the card above. It only commits when a number really moved${since ? `, and the last move was on ${since}` : ''}.
 
 Want your own? Fork it, set \`TRY_HARD_USER\` in [the workflow](.github/workflows/update.yml) to your username, and run it once.
 `;
