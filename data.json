@@ -1,18 +1,19 @@
 {
   "earned": {
+    "pair-extraordinaire": 1,
     "pull-shark": 3,
     "galaxy-brain": 1,
     "public-sponsor": 1,
     "quickdraw": 1,
     "yolo": 1
   },
-  "merged": 430,
+  "merged": 488,
   "answers": 6,
   "best": {
     "name": "chibi-desktop-assistant",
     "stars": 2
   },
-  "pairs": 23,
+  "pairs": 28,
   "stars": 2,
-  "since": "2026-12-28"
+  "since": "2026-12-29"
 }
